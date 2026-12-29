@@ -3,12 +3,12 @@
 
 int main()
 {
-  float radius;
+  float r;
   float area;
- printf("Enter the radius of the circle",\n);
- scanf("%d",&radius);
+ printf("Enter the r of the circle",\n);
+ scanf("%d",r);
  float area
- area=(PI*radius*radius);
+ area=(PI*r*r);
  printf(" area of the circle is:2f\n",area);
  return 0;
  }
